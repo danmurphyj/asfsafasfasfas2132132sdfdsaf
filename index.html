@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>$JEET — The Biggest Loser in History</title>
+    <link rel="stylesheet" href="./src/css/main.css">
+</head>
+<body>
+<main class="page">
+    <header class="nav">
+        <a class="logo" href="#">$JEET</a>
+
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true" />
+        <label for="nav-toggle" class="nav-burger" aria-label="Open menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+        <label for="nav-toggle" class="nav-overlay" aria-hidden="true"></label>
+
+        <div class="nav-panel">
+            <nav class="nav-menu nav-links">
+                <a href="#story">About</a>
+                <a href="#wealth">Regret</a>
+                <a href="#tokenomics">Tokenomics</a>
+                <a href="#buy">How to Buy</a>
+            </nav>
+            <div class="nav-social">
+                <a class="nav-social-link" href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                    </svg>
+                </a>
+                <a class="nav-social-link" href="https://t.me" target="_blank" rel="noopener noreferrer" aria-label="Telegram">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                    </svg>
+                </a>
+                <a class="nav-social-link" href="https://dexscreener.com/" target="_blank" rel="noopener noreferrer" aria-label="Dexscreener">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                        <rect x="3" y="3" width="18" height="18" rx="4" stroke="currentColor" stroke-width="2"/>
+                        <path d="M7 15l4-5 3 3 3-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+            </div>
+            <a class="btn nav-buy" href="#buy">BUY $JEET 🍕</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-copy">
+            <span class="kicker">THE PIZZA SELLER COIN</span>
+            <h1>
+                The Biggest
+                <span class="red-text">Loser</span>
+                In History
+            </h1>
+            <p>
+                He sold 10,000 BTC for two pizzas. Today he could have yachts, mansions,
+                supercars, penthouses and freedom. Instead, he became the ultimate JEET meme.
+            </p>
+            <div class="hero-actions">
+                <a class="btn red" href="#buy">BUY $JEET</a>
+                <a class="btn" href="#">JOIN TELEGRAM</a>
+            </div>
+            <div class="ca-card price-box">
+                <h3 class="ca-title">Contract Address (CA)</h3>
+                <div class="ca-field">
+                    <code class="ca-address" id="header-ca">NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump</code>
+                    <button type="button" class="ca-copy" aria-label="Copy contract address" data-copy="#header-ca">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <rect x="8" y="8" width="12" height="12" rx="2" stroke="currentColor" stroke-width="2"/>
+                            <path d="M6 16V6a2 2 0 0 1 2-2h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="hero-art" aria-label="Cartoon illustration of pizza seller regret">
+            <img class="hero-art-img" src="src/images/hero.png" alt="Cartoon illustration of pizza seller regret">
+        </div>
+    </section>
+
+    <section class="pizza-story" id="story">
+        <div class="story-card main-story">
+            <span class="stamp">THE REFERENCE</span>
+            <h2>Bitcoin Pizza Day</h2>
+            <p>
+                The whole joke comes from the legendary crypto story: on <strong>May 22, 2010</strong>,
+                programmer <strong>Laszlo Hanyecz</strong> traded <strong>10,000 BTC</strong> for
+                <strong>two Papa John’s pizzas</strong>. At the time, the coins were worth about
+                <strong>$41</strong>.
+            </p>
+        </div>
+        <div class="story-card receipt">
+            <span class="receipt-title">PIZZA RECEIPT</span>
+            <div class="receipt-row"><span>2 pizzas</span><strong>$41</strong></div>
+            <div class="receipt-row"><span>Paid with</span><strong>10,000 BTC</strong></div>
+            <div class="receipt-row"><span>Today</span><strong>$776M+</strong></div>
+            <div class="receipt-total">Worst take-profit ever.</div>
+        </div>
+        <div class="story-card moral">
+            <span class="stamp red-stamp">MORAL</span>
+            <h3>He didn’t just buy dinner.</h3>
+            <p>He sold the future for a quick slice. $JEET turns that legendary regret into a meme.</p>
+        </div>
+    </section>
+
+
+    <section class="losses-section" id="wealth">
+        <div class="loss-card">
+            <span class="loss-emoji">🛥️</span>
+            <h3>NO YACHTS</h3>
+            <p>Could've been sailing the Mediterranean.</p>
+        </div>
+
+        <div class="loss-card">
+            <span class="loss-emoji">🏎️</span>
+            <h3>NO LAMBOS</h3>
+            <p>Still driving the pizza delivery mindset.</p>
+        </div>
+
+        <div class="loss-card">
+            <span class="loss-emoji">🏰</span>
+            <h3>NO MANSIONS</h3>
+            <p>10,000 BTC could buy entire neighborhoods.</p>
+        </div>
+
+        <div class="loss-card">
+            <span class="loss-emoji">✈️</span>
+            <h3>NO PRIVATE JETS</h3>
+            <p>One pizza order. Infinite missed flights.</p>
+        </div>
+
+        <div class="loss-card">
+            <span class="loss-emoji">💎</span>
+            <h3>NO GENERATIONAL WEALTH</h3>
+            <p>His future family would've been rich forever.</p>
+        </div>
+
+        <div class="loss-card loser-card">
+            <span class="loss-emoji">🍕😭</span>
+            <h3>HE GOT PIZZA INSTEAD</h3>
+            <p>The most expensive take-profit in human history.</p>
+        </div>
+    </section>
+
+    <section class="split-title">
+        <h2>He sold the future for $41.</h2>
+        <div class="arrow">➜</div>
+        <h2>He could have lived like a king.</h2>
+    </section>
+
+    <section class="comparison">
+        <div class="panel bad">
+            <span class="tag">WHAT HE GOT</span>
+            <h2>2 pizzas and eternal regret.</h2>
+            <ul>
+                <li>No wealth</li>
+                <li>No lambos</li>
+                <li>No mansions</li>
+                <li>No yacht life</li>
+                <li>Only meme status</li>
+            </ul>
+            <div class="panel-emoji">😭🍕</div>
+        </div>
+
+        <div class="panel good">
+            <span class="tag">WHAT HE COULD HAVE HAD</span>
+            <h2>Billions of flex potential.</h2>
+            <ul>
+                <li>$673M+ net worth</li>
+                <li>Yachts and private jets</li>
+                <li>Luxury cars and mansions</li>
+                <li>Financial freedom</li>
+                <li>Legend status</li>
+            </ul>
+            <div class="panel-emoji">🤑💸</div>
+        </div>
+    </section>
+
+    <section class="cta-strip" id="buy">
+        <div class="sad-pizza">🍕😭</div>
+        <div>
+            <h2>DON’T BE THE NEXT JEET. HOLD $JEET.</h2>
+            <p>$JEET is for everyone who sold too early, cried later, and promised: never again.</p>
+        </div>
+        <a class="btn" href="#">BUY $JEET NOW 🚀</a>
+    </section>
+
+    <section class="cards">
+        <article class="content-card calculator" id="calculator">
+            <h3>Pizza Regret Calculator</h3>
+            <p class="calc-label">I sold at <input type="number" id="regret-input" class="regret-input" value="100" min="0" step="1" /> USD</p>
+            <p class="calc-hint">You didn’t take profit. You ordered emotional damage.</p>
+            <div class="regret-number" id="regret-output" aria-live="polite" data-value="0">$0</div>
+            <button type="button" class="btn red" id="regret-calc">Calculate My Regret</button>
+        </article>
+
+        <article class="content-card tokenomics" id="tokenomics">
+            <h3>Tokenomics</h3>
+            <div class="row"><span>Supply</span><strong>1,000,000,000</strong></div>
+            <div class="row"><span>Tax</span><strong>0/0</strong></div>
+            <div class="row"><span>Liquidity</span><strong>Burned</strong></div>
+            <div class="row"><span>Contract</span><strong>Renounced</strong></div>
+            <div class="row"><span>Utility</span><strong>Regret</strong></div>
+        </article>
+
+        <article class="content-card roadmap" id="roadmap">
+            <h3>Roadmap</h3>
+
+            <div class="roadmap-compact">
+                <div class="roadmap-step">
+                    <span>🍕</span>
+                    <h4>Launch</h4>
+                    <p>Pizza goes live</p>
+                </div>
+
+                <div class="roadmap-step">
+                    <span>😭</span>
+                    <h4>Jeets Sell</h4>
+                    <p>Paper hands cry</p>
+                </div>
+
+                <div class="roadmap-step">
+                    <span>📈</span>
+                    <h4>Pump</h4>
+                    <p>Chart goes up</p>
+                </div>
+
+                <div class="roadmap-step">
+                    <span>👑</span>
+                    <h4>Legend</h4>
+                    <p>Holders win</p>
+                </div>
+            </div>
+
+            <div class="roadmap-footer">
+                Never sell for pizza again.
+            </div>
+        </article>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <a class="footer-logo" href="#">
+                    <img class="logo-img" src="src/images/logo.png" alt="Logo">
+                    <span>$JEET</span>
+                </a>
+                <p class="footer-tagline">Born from the most expensive pizza in history. Don’t sell the slice. Hold the meme.</p>
+                <a class="btn red footer-cta" href="#buy">BUY $JEET 🍕</a>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-heading">Explore</h4>
+                <nav class="footer-nav">
+                    <a href="#story">About</a>
+                    <a href="#wealth">Regret</a>
+                    <a href="#tokenomics">Tokenomics</a>
+                    <a href="#buy">How to Buy</a>
+                </nav>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-heading">Community</h4>
+                <div class="footer-social">
+                    <a href="https://twitter.com" target="_blank" rel="noopener noreferrer">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                        Twitter
+                    </a>
+                    <a href="https://t.me" target="_blank" rel="noopener noreferrer">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+                        Telegram
+                    </a>
+                    <a href="https://dexscreener.com/" target="_blank" rel="noopener noreferrer">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4" stroke="currentColor" stroke-width="2"/><path d="M7 15l4-5 3 3 3-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        Dexscreener
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-col footer-ca-block">
+                <h4 class="footer-heading">Contract</h4>
+                <div class="ca-field footer-ca-field">
+                    <code class="ca-address" id="footer-ca">NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump</code>
+                    <button type="button" class="ca-copy" aria-label="Copy contract address" data-copy="#footer-ca">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <rect x="8" y="8" width="12" height="12" rx="2" stroke="currentColor" stroke-width="2"/>
+                            <path d="M6 16V6a2 2 0 0 1 2-2h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p class="footer-disclaimer">$JEET is a meme coin</p>
+            <p class="footer-copy">© 2026 $JEET · Never sell for pizza again 🍕</p>
+        </div>
+    </footer>
+</main>
+<script src="./src/js/script.js" defer></script>
+</body>
+</html>
